@@ -1,3 +1,4 @@
+Problem statement: To develop a menu-driven College Lost and Found System using C programming that allows students and staff to report, search, view, and manage lost and found items and track their return status efficiently.
 ================================
    COLLEGE LOST AND FOUND SYSTEM
 ================================
